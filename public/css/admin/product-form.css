@@ -1,0 +1,171 @@
+/* ===== ROOT COLORS ===== */
+:root {
+    --bg: #f5efe6;
+    --card: #fffaf3;
+    --primary: #4b2e2b;
+    --accent: #c8a96a;
+    --text: #2d2d2d;
+    --border: #e6dcd0;
+    --error: #c0392b;
+}
+
+/* ===== PAGE BACKGROUND ===== */
+body {
+    background: var(--bg);
+    font-family: 'Segoe UI', sans-serif;
+    color: var(--text);
+}
+
+/* ===== WRAPPER ===== */
+.product-form-wrap {
+    max-width: 700px;
+    margin: 40px auto;
+    background: var(--card);
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* ===== HEADER ===== */
+.form-header {
+    border-top: 5px solid var(--accent);
+    padding-top: 10px;
+    margin-bottom: 25px;
+}
+
+.form-overline {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: var(--accent);
+    text-transform: uppercase;
+}
+
+.form-header h2 {
+    margin: 5px 0 0;
+    font-weight: 600;
+}
+
+.form-header em {
+    color: var(--primary);
+    font-style: normal;
+}
+
+/* ===== FORM GROUP ===== */
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+.req {
+    color: var(--accent);
+}
+
+/* ===== INPUT ===== */
+.form-control {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: #fff;
+    transition: 0.3s;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 2px rgba(200,169,106,0.2);
+}
+
+/* ===== ROW (PRICE + STOCK) ===== */
+.form-row {
+    display: flex;
+    gap: 15px;
+}
+
+.form-row .form-group {
+    flex: 1;
+}
+
+/* ===== TEXTAREA ===== */
+textarea.form-control {
+    resize: none;
+}
+
+/* ===== ERROR ===== */
+.field-error {
+    color: var(--error);
+    font-size: 13px;
+}
+
+/* ===== DIVIDER ===== */
+.form-divider {
+    height: 1px;
+    background: var(--border);
+    margin: 25px 0;
+}
+
+/* ===== FILE UPLOAD ===== */
+.file-upload-zone {
+    border: 2px dashed var(--border);
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    background: #fff;
+    transition: 0.3s;
+}
+
+.file-upload-zone:hover {
+    border-color: var(--accent);
+    background: #fffdf8;
+}
+
+.file-upload-icon svg {
+    width: 30px;
+    stroke: var(--primary);
+    fill: none;
+}
+
+.file-upload-text {
+    font-weight: 500;
+}
+
+.file-upload-hint {
+    font-size: 12px;
+    color: gray;
+}
+
+/* ===== BUTTONS ===== */
+.form-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.submit-btn {
+    background: var(--primary);
+    color: white;
+    padding: 10px 18px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: #3a2320;
+}
+
+.cancel-link {
+    color: gray;
+    text-decoration: none;
+}
+
+.cancel-link:hover {
+    color: var(--primary);
+}

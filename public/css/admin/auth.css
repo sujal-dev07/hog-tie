@@ -1,0 +1,114 @@
+/* FULL BACKGROUND */
+.luxury-login-wrapper {
+    min-height: 100vh;
+    background: url('/images/login.png') no-repeat center center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Playfair Display', serif;
+}
+
+/* NO OVERLAY — REMOVE FADE */
+.luxury-login-wrapper::before {
+    display: none;
+}
+
+/* CARD EXACT STYLE */
+.luxury-login-card {
+    width: 560px;
+    background: #f3e9df;
+    padding: 70px 60px;
+    border: 2px solid #c8b8a8;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+/* BRAND */
+.brand-title {
+    font-size: 18px;
+    letter-spacing: 3px;
+    color: #6b3f2e;
+}
+
+.brand-sub {
+    font-size: 12px;
+    color: #8a5a44;
+    margin-bottom: 30px;
+}
+
+/* WELCOME */
+.welcome-text {
+    font-size: 42px;
+    color: #5a3426;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #7b5e57;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+/* DECORATIVE LINE */
+.subtitle::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 1px;
+    background: #bda996;
+    margin: 20px auto 0;
+}
+
+/* INPUT BOXES */
+.input-group {
+    margin-bottom: 25px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 16px;
+    border: 2px solid #cbbfb2;
+    background: #fdf8f2;
+    font-size: 14px;
+    outline: none;
+}
+
+.input-group input:focus {
+    border-color: #8a5a44;
+}
+
+/* REMEMBER + FORGOT */
+.login-options {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 35px;
+    color: #6b3f2e;
+}
+
+/* BUTTON EXACT DARK BROWN */
+.luxury-btn {
+    width: 100%;
+    padding: 18px;
+    background: linear-gradient(to right, #5a3426, #7a4b36);
+    color: #fff;
+    border: none;
+    letter-spacing: 4px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.luxury-btn:hover {
+    background: linear-gradient(to right, #4a2b1f, #6b3f2e);
+}
+
+/* LINKS */
+.extra-links {
+    margin-top: 30px;
+    font-size: 15px;
+}
